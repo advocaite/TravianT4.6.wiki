@@ -6,7 +6,7 @@ ubuntu 22.04
 `adduser travian`
 2. add a new configuration file to the /etc/sudoers.d/ folder. Create a new file located here:
 
-`/etc/sudoers.d/{username}-user`
+`/etc/sudoers.d/travian-user`
 
 3. Add the following content:
 
