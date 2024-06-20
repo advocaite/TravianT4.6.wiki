@@ -62,7 +62,7 @@ for instance, api,gpack,payment,voting.
 
 The script uses ssl so you will need to set that up cloudflare, certbot,what ever. 
 If u want to selfsign check this out
-`[https://gist.github.com/lon-io/443bbc7b1caa0b7c48bd3cfd0b89532a](https://gist.github.com/lon-io/443bbc7b1caa0b7c48bd3cfd0b89532a)`
+`https://gist.github.com/lon-io/443bbc7b1caa0b7c48bd3cfd0b89532a`
 
 it also uses cloudflareSDK to setup subdomains for you when you install servers
 
