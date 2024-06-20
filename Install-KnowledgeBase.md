@@ -39,7 +39,7 @@ then install php
 install some extenstions for php
 `sudo apt install php7.3-mysql php7.3-mbstring php7.3-xml php7.3-curl `
 
-Instal redis server and php extention
+## Instal redis server and php extention
 
 Server:
 `https://www.cherryservers.com/blog/install-redis-ubuntu`
@@ -47,7 +47,7 @@ Server:
 php extention
 `sudo apt install php7.3-redis`
 
-install geoip-beta extention
+## install geoip-beta extention
 `compelicated need to google more eassy way.`
 
 git is already installed in ubuntu 22.04
@@ -55,7 +55,7 @@ make a fork and pull repo to anywhere you like remeber the paths for later to po
 
 import main.sql into table called main this file is very important for setting up servers in db.
 
-TODO NEED HELP 
+# TODO NEED HELP 
 
 seting up nginx to work correctly and point to correct sections
 for instance, api,gpack,payment,voting.
