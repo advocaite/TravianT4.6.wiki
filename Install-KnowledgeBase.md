@@ -57,10 +57,26 @@ php extention
 you will have to make sure to include exstention to php.ini
 `"extension=geoip.so"`
 
-## installing git
+## installing git and your first pull
 
 git is already installed in ubuntu 22.04
-make a fork and pull repo to anywhere you like remeber the paths for later to point to right section<subdomain>
+this is how i did it.
+
+`sudo mkdir travian`
+
+`cd travian`
+
+`sudo git init .`
+
+`sudo git remote add -t \* -f origin https://github.com/advocaite/TravianT4.6.git`
+
+`sudo git pull origin main`
+
+`cd /`
+
+`chown -R travian.travian travian`
+
+We may copy or move directories later and edit files if need just be aware or how changes can affect git if you update files from main origin.
 
 ## mysql setup
 you will need to decide on phpmyadmin but make sure you use php7.3
@@ -69,7 +85,9 @@ or you can do it via commands
 create a new user and grant them all privleges this will be main user for script you update global config with information you recive.
 
 import main.sql into table called main this file is very important for setting up servers in db.
-you can do this for example: `mysql -u username -p database_name < /travian/main.sql`
+you can do this for example: 
+
+`mysql -u username -p database_name < /travian/main.sql`
 
 # TODO NEED HELP 
 
