@@ -57,12 +57,12 @@ php extention
 you will have to make sure to include exstention to php.ini
 `"extension=geoip.so"`
 
-##installing git
+## installing git
 
 git is already installed in ubuntu 22.04
 make a fork and pull repo to anywhere you like remeber the paths for later to point to right section<subdomain>
 
-##mysql setup
+## mysql setup
 you will need to decide on phpmyadmin but make sure you use php7.3
 or you can do it via commands
 
@@ -74,7 +74,7 @@ import main.sql into table called main this file is very important for setting u
 # TODO NEED HELP 
 
 seting up nginx to work correctly and point to correct sections
-for instance, api,gpack,payment,voting.
+for instance, api,gpack,payment,voting. Almost finished.
 
 The script uses ssl so you will need to set that up cloudflare, certbot,what ever. 
 If u want to selfsign check this out
