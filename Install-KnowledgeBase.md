@@ -37,7 +37,7 @@ then install php
 `sudo apt install php7.3 `
 
 install some extenstions for php
-`sudo apt install php7.3-mysql php7.3-mbstring php7.3-xml php7.3-curl `
+`sudo apt install php7.3-mysql php7.3-mbstring php7.3-xml php7.3-curl php7.3-zip php7.3-gd php7.3-dev `
 
 ## Instal redis server and php extention
 
