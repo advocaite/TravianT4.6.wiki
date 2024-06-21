@@ -67,9 +67,9 @@ you will need to decide on phpmyadmin but make sure you use php7.3
 or you can do it via commands
 
 create a new user and grant them all privleges this will be main user for script you update global config with information you recive.
-you need to import the main.sql file and make sure the server connection info is updated when you setup dev server.
 
 import main.sql into table called main this file is very important for setting up servers in db.
+you can do this for example: `mysql -u username -p database_name < /travian/main.sql`
 
 # TODO NEED HELP 
 
