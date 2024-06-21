@@ -48,10 +48,26 @@ php extention
 `sudo apt install php7.3-redis`
 
 ## install geoip-beta extention
-`compelicated need to google more eassy way.`
+`sudo apt-get -y install gcc make autoconf libc-dev pkg-config`
+
+`sudo apt-get -y install libgeoip-dev`
+
+`sudo pecl install geoip-beta.`
+
+you will have to make sure to include exstention to php.ini
+`"extension=geoip.so"`
+
+##installing git
 
 git is already installed in ubuntu 22.04
 make a fork and pull repo to anywhere you like remeber the paths for later to point to right section<subdomain>
+
+##mysql setup
+you will need to decide on phpmyadmin but make sure you use php7.3
+or you can do it via commands
+
+create a new user and grant them all privleges this will be main user for script you update global config with information you recive.
+you need to import the main.sql file and make sure the server connection info is updated when you setup dev server.
 
 import main.sql into table called main this file is very important for setting up servers in db.
 
