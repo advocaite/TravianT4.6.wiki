@@ -134,8 +134,8 @@ php-sysvshm php-curl php-sockets php-ftp php-calendar php-fileinfo php-zip php-g
 ### 4.3 Restart PHP-FPM
 `sudo systemctl restart php-fpm`
 
-
-## installing git and your first pull
+***
+## installing git and your first pull (**NOT USE NOW**)
 
 git is already installed in ubuntu 22.04
 this is how i did it.
@@ -166,3 +166,4 @@ import main.sql into table called main this file is very important for setting u
 you can do this for example: 
 
 `mysql -u username -p database_name < /travian/main.sql`
+***
