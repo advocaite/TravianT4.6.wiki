@@ -122,7 +122,7 @@ php-sysvshm php-curl php-sockets php-ftp php-calendar php-fileinfo php-zip php-g
 ## 4 Update PHP Configuration
 
 ### 4.1 Edit the php.ini file
-sudo nano /etc/php.ini
+`sudo nano /etc/php.ini`
 
 ### 4.2 Add or modify the following lines in the php.ini file
 `max_execution_time = 300       # 5 minutes`
